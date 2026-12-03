@@ -7,3 +7,9 @@
 *.order
 .*.cmd
 .module-common.o
+
+# User-space test and capture programs
+/capture
+/test
+/test_epoll
+/test_concurrent
